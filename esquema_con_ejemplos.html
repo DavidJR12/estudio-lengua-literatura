@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lengua y Literatura | Con Ejemplos Visuales</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #fbbf24;
+            --secondary: #3b82f6;
+            --accent: #10b981;
+            --bg-primary: #0a0e1a;
+            --bg-card: #1a1f2e;
+            --bg-hover: #232938;
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #64748b;
+            --border: #2d3748;
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5);
+            --shadow-glow: 0 0 20px rgba(251, 191, 36, 0.3);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .example-box {
+            background: var(--bg-hover);
+            border-left: 4px solid var(--secondary);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0.5rem;
+        }
+
+        .example-title {
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .example-content {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .visual-diagram {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(16, 185, 129, 0.1));
+            border: 2px dashed var(--border);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .item {
+            padding: 1rem;
+            margin: 0.75rem 0;
+            background: var(--bg-hover);
+            border-radius: 0.5rem;
+            border-left: 3px solid var(--accent);
+        }
+
+        .item-title {
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .item-desc {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .print-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--primary);
+            color: var(--bg-primary);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 2rem;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-lg), var(--shadow-glow);
+            transition: transform 0.3s;
+        }
+
+        .print-btn:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 1.75rem;
+            }
+            .print-btn {
+                bottom: 1rem;
+                right: 1rem;
+                padding: 0.75rem 1.5rem;
+            }
+        }
+
+        @media print {
+            .print-btn {
+                display: none;
+            }
+            body {
+                background: white;
+                color: black;
+            }
+            .card, .item, .example-box {
+                background: white;
+                border-color: #ccc;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Lengua y Literatura - Con Ejemplos Visuales</h1>
+
+        <!-- BLOQUE 1: COMUNICACIÓN Y LENGUA -->
+        <div class="section">
+            <h2 class="section-title">📘 BLOQUE 1: Comunicación y Lengua</h2>
+
+            <!-- PROPIEDADES TEXTUALES -->
+            <div class="card">
+                <h3 class="card-title">📝 Propiedades Textuales</h3>
+
+                <div class="item">
+                    <div class="item-title">1️⃣ ADECUACIÓN</div>
+                    <div class="item-desc">Adaptar el texto a la situación comunicativa</div>
+                    
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            <strong>❌ Inadecuado:</strong> "Colega, tu propuesta mola cantidad" (en reunión formal)<br>
+                            <strong>✅ Adecuado:</strong> "Su propuesta me parece muy interesante" (en reunión formal)
+                        </div>
+                    </div>
+
+                    <div class="visual-diagram">
+                        📱 WhatsApp → Informal<br>
+                        📧 Email trabajo → Formal<br>
+                        📄 Examen → Académico
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">2️⃣ COHERENCIA</div>
+                    <div class="item-desc">Unidad temática y organización lógica</div>
+                    
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            <strong>❌ Incoherente:</strong> "Me gusta el fútbol. Ayer comí pizza. Los gatos tienen bigotes."<br>
+                            <strong>✅ Coherente:</strong> "Me gusta el fútbol. Mi equipo favorito es el Barcelona. Veo todos sus partidos."
+                        </div>
+                    </div>
+
+                    <div class="visual-diagram">
+                        Introducción → Desarrollo → Conclusión<br>
+                        📌 Todo sobre UN tema central
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">3️⃣ COHESIÓN</div>
+                    <div class="item-desc">Conexión entre las partes del texto</div>
+                    
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplos de mecanismos:</div>
+                        <div class="example-content">
+                            <strong>• Pronombres:</strong> "María llegó. <u>Ella</u> traía flores."<br>
+                            <strong>• Conectores:</strong> "Estudié mucho, <u>por tanto</u> aprobé."<br>
+                            <strong>• Sinónimos:</strong> "El <u>perro</u> jugaba. El <u>can</u> estaba feliz."<br>
+                            <strong>• Elipsis:</strong> "Juan canta y María [canta] baila."
+                        </div>
+                    </div>
+
+                    <div class="visual-diagram">
+                        🔗 Oración 1 → [conector] → Oración 2<br>
+                        Todo conectado como una cadena
+                    </div>
+                </div>
+            </div>
+
+            <!-- FUNCIONES DEL LENGUAJE -->
+            <div class="card">
+                <h3 class="card-title">🗣️ Funciones del Lenguaje</h3>
+
+                <div class="item">
+                    <div class="item-title">📰 INFORMATIVA / REFERENCIAL</div>
+                    <div class="item-desc">Transmitir información objetiva</div>
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            "El agua hierve a 100°C"<br>
+                            "Mañana habrá lluvia en Madrid"<br>
+                            "La fotosíntesis produce oxígeno"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">📊 Noticias • 📚 Libros de texto • 📄 Informes</div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">❤️ EXPRESIVA / EMOTIVA</div>
+                    <div class="item-desc">Expresar sentimientos y emociones</div>
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            "¡Qué feliz estoy!"<br>
+                            "Me siento tan triste hoy..."<br>
+                            "¡Ay, qué dolor!"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">📔 Diario personal • 💌 Carta íntima • 🎵 Poesía lírica</div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">👉 APELATIVA / CONATIVA</div>
+                    <div class="item-desc">Influir en el receptor</div>
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            "Compra ahora y ahorra 50%"<br>
+                            "Cierra la puerta, por favor"<br>
+                            "¡Vota por el cambio!"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">📺 Publicidad • 🎯 Órdenes • 🗳️ Propaganda</div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">✨ POÉTICA / ESTÉTICA</div>
+                    <div class="item-desc">Crear belleza con el lenguaje</div>
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            "Verde que te quiero verde" (García Lorca)<br>
+                            "Era del año la estación florida"<br>
+                            Eslogan: "Just Do It"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">📖 Literatura • 🎭 Teatro • 💫 Eslóganes creativos</div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">📞 FÁTICA</div>
+                    <div class="item-desc">Iniciar, mantener o cerrar el contacto</div>
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            "¿Diga?"<br>
+                            "¿Me escuchas?"<br>
+                            "Buenos días"<br>
+                            "¿Entiendes?"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">☎️ Llamadas • 💬 Saludos • 👋 Despedidas</div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">📚 METALINGÜÍSTICA</div>
+                    <div class="item-desc">Hablar sobre la lengua misma</div>
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo:</div>
+                        <div class="example-content">
+                            "La palabra 'casa' es un sustantivo"<br>
+                            "'Hola' se escribe con H"<br>
+                            "Esta oración tiene 5 palabras"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">📕 Diccionarios • 📘 Gramáticas • 👨‍🏫 Clases de lengua</div>
+                </div>
+            </div>
+
+            <!-- MORFOLOGÍA -->
+            <div class="card">
+                <h3 class="card-title">🔤 Morfología - Estructura de la Palabra</h3>
+
+                <div class="item">
+                    <div class="item-title">🌳 LEXEMA (Raíz)</div>
+                    <div class="item-desc">Parte que contiene el significado principal</div>
+                    
+                    <div class="visual-diagram">
+                        LIBR- → libro, librería, librero, libresco<br>
+                        🌱 Raíz común en todas
+                    </div>
+
+                    <div class="example-box">
+                        <div class="example-title">💡 Más ejemplos:</div>
+                        <div class="example-content">
+                            <strong>PAN-:</strong> pan, panadero, panadería, panecillo<br>
+                            <strong>CANT-:</strong> cantar, cantante, canción, canto<br>
+                            <strong>MAR-:</strong> mar, marino, marítimo, marinero
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🔧 MORFEMAS FLEXIVOS</div>
+                    <div class="item-desc">Indican género, número, tiempo...</div>
+                    
+                    <div class="visual-diagram">
+                        niñ<strong style="color: #fbbf24;">-o</strong> (masc) → niñ<strong style="color: #fbbf24;">-a</strong> (fem)<br>
+                        cas<strong style="color: #3b82f6;">-a</strong> (sing) → cas<strong style="color: #3b82f6;">-as</strong> (plur)<br>
+                        cant<strong style="color: #10b981;">-o</strong> (presente) → cant<strong style="color: #10b981;">-é</strong> (pasado)
+                    </div>
+
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplo en verbo:</div>
+                        <div class="example-content">
+                            CANT-<strong>aba</strong>-<strong>mos</strong><br>
+                            └ LEXEMA + morfema tiempo + morfema persona
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">➕ MORFEMAS DERIVATIVOS</div>
+                    <div class="item-desc">Crean nuevas palabras</div>
+                    
+                    <div class="visual-diagram">
+                        <strong style="color: #fbbf24;">PRE-</strong>historia (prefijo)<br>
+                        feliz<strong style="color: #3b82f6;">-MENTE</strong> (sufijo)<br>
+                        <strong style="color: #fbbf24;">IN-</strong>útil (prefijo negativo)
+                    </div>
+
+                    <div class="example-box">
+                        <div class="example-title">💡 Cadena derivativa:</div>
+                        <div class="example-content">
+                            útil → <strong>in</strong>-útil → inutil<strong>-idad</strong> → inutilidad<strong>-es</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FORMACIÓN DE PALABRAS -->
+            <div class="card">
+                <h3 class="card-title">⚙️ Formación de Palabras</h3>
+
+                <div class="item">
+                    <div class="item-title">1️⃣ DERIVACIÓN</div>
+                    <div class="visual-diagram">
+                        in- + útil = inútil<br>
+                        feliz + -mente = felizmente<br>
+                        pan + -adero = panadero
+                    </div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            útil → inútil → inutilidad → inutilidades
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">2️⃣ COMPOSICIÓN</div>
+                    <div class="visual-diagram">
+                        saca + corchos = sacacorchos 🍾<br>
+                        abre + latas = abrelatas 🥫<br>
+                        pelo + rojo = pelirrojo 👩‍🦰
+                    </div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            <strong>Dos palabras independientes</strong> → <strong>Una nueva palabra</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">3️⃣ PARASÍNTESIS</div>
+                    <div class="visual-diagram">
+                        en- + cabeza + -ar = encabezar<br>
+                        (❌ no existe "encabeza" ni "cabezar")
+                    </div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            Composición + Derivación <strong>simultánea</strong>:<br>
+                            siete + mes + -ino = sietemesino<br>
+                            a- + noche + -ecer = anochecer
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">4️⃣ ACRONIMIA</div>
+                    <div class="visual-diagram">
+                        ONG = Organización No Gubernamental<br>
+                        OVNI = Objeto Volador No Identificado 🛸<br>
+                        DNI = Documento Nacional de Identidad 🪪
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">5️⃣ ACORTAMIENTO</div>
+                    <div class="visual-diagram">
+                        fotografía → foto 📷<br>
+                        bicicleta → bici 🚲<br>
+                        profesor → profe 👨‍🏫<br>
+                        colegio → cole 🏫
+                    </div>
+                </div>
+            </div>
+
+            <!-- SINTAGMAS -->
+            <div class="card">
+                <h3 class="card-title">🔗 Sintagmas - Grupos de Palabras</h3>
+
+                <div class="item">
+                    <div class="item-title">📦 SN - Sintagma Nominal</div>
+                    <div class="item-desc">Núcleo = sustantivo o pronombre</div>
+                    
+                    <div class="visual-diagram">
+                        [<strong style="color: #3b82f6;">El</strong> coche <strong style="color: #fbbf24;">rojo</strong> <strong style="color: #10b981;">de mi padre</strong>]<br>
+                        └ Det + <strong>NÚCLEO</strong> + Adj + Complemento
+                    </div>
+
+                    <div class="example-box">
+                        <div class="example-title">💡 Más ejemplos:</div>
+                        <div class="example-content">
+                            • [La casa azul]<br>
+                            • [Mis libros favoritos]<br>
+                            • [Ella] ← pronombre como núcleo
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">⚡ SV - Sintagma Verbal</div>
+                    <div class="item-desc">Núcleo = verbo (funciona como predicado)</div>
+                    
+                    <div class="visual-diagram">
+                        María [<strong style="color: #fbbf24;">come</strong> manzanas rojas]<br>
+                        ← Sujeto  ← <strong>PREDICADO</strong> (SV)
+                    </div>
+
+                    <div class="example-box">
+                        <div class="example-content">
+                            • [estudia mucho]<br>
+                            • [viene de Madrid]<br>
+                            • [es muy inteligente]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🎨 SAdj - Sintagma Adjetival</div>
+                    <div class="visual-diagram">
+                        [<strong style="color: #3b82f6;">muy</strong> <strong style="color: #fbbf24;">orgulloso</strong> <strong style="color: #10b981;">de ti</strong>]<br>
+                        └ Mod + <strong>NÚCLEO</strong> + Compl
+                    </div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • [bastante alto]<br>
+                            • [feliz por tu éxito]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">⏱️ SAdv - Sintagma Adverbial</div>
+                    <div class="visual-diagram">
+                        [<strong style="color: #3b82f6;">bastante</strong> <strong style="color: #fbbf24;">lejos</strong> <strong style="color: #10b981;">de aquí</strong>]<br>
+                        └ Mod + <strong>NÚCLEO</strong> + Compl
+                    </div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • [muy rápidamente]<br>
+                            • [demasiado tarde]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🔀 SPrep - Sintagma Preposicional</div>
+                    <div class="visual-diagram">
+                        [<strong style="color: #fbbf24;">de</strong> Madrid] [<strong style="color: #fbbf24;">para</strong> ti] [<strong style="color: #fbbf24;">sin</strong> dinero]<br>
+                        └ PREP + Término (SN)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOQUE 2: LITERATURA -->
+        <div class="section">
+            <h2 class="section-title">📗 BLOQUE 2: Literatura</h2>
+
+            <!-- RECURSOS LITERARIOS -->
+            <div class="card">
+                <h3 class="card-title">✨ Recursos Literarios - Figuras Retóricas</h3>
+
+                <div class="item">
+                    <div class="item-title">💫 METÁFORA</div>
+                    <div class="item-desc">Identificar dos términos por semejanza</div>
+                    <div class="example-box">
+                        <div class="example-title">💡 Ejemplos:</div>
+                        <div class="example-content">
+                            • "Tus <strong>ojos</strong> son dos <strong>luceros</strong>" (ojos = luceros brillantes)<br>
+                            • "El <strong>tiempo</strong> es <strong>oro</strong>" (tiempo = valioso como el oro)<br>
+                            • "Las <strong>perlas</strong> de tu boca" (dientes = perlas)
+                        </div>
+                    </div>
+                    <div class="visual-diagram">
+                        🌟 A = B (porque se parecen)<br>
+                        No dice "como", directamente identifica
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🔄 SÍMIL o COMPARACIÓN</div>
+                    <div class="item-desc">Comparación explícita con "como", "cual", "parece"</div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • "Tus dientes <strong>como</strong> perlas"<br>
+                            • "Fuerte <strong>como</strong> un león" 🦁<br>
+                            • "Blanco <strong>cual</strong> la nieve" ❄️<br>
+                            • "<strong>Parece</strong> una rosa"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">
+                        🔗 A es COMO B<br>
+                        (usa palabra comparativa)
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🗣️ PERSONIFICACIÓN</div>
+                    <div class="item-desc">Dar cualidades humanas a objetos/animales</div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • "El <strong>viento susurra</strong> secretos" 🌬️<br>
+                            • "El <strong>sol sonríe</strong> en el cielo" ☀️<br>
+                            • "Las <strong>flores bailan</strong> con la brisa" 🌸<br>
+                            • "La <strong>luna nos mira</strong> desde arriba" 🌙
+                        </div>
+                    </div>
+                    <div class="visual-diagram">
+                        🎭 Objeto/Animal → Actúa como HUMANO
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">📏 HIPÉRBOLE</div>
+                    <div class="item-desc">Exageración desmesurada</div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • "Lloré <strong>un río</strong> de lágrimas" 😭<br>
+                            • "Te he dicho <strong>mil veces</strong>"<br>
+                            • "Érase un hombre a una <strong>nariz pegado</strong>" (Quevedo)<br>
+                            • "Tengo <strong>tanta hambre</strong> que me comería un elefante" 🐘
+                        </div>
+                    </div>
+                    <div class="visual-diagram">
+                        📊 Realidad × 1000 = Hipérbole
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">⚖️ ANTÍTESIS</div>
+                    <div class="item-desc">Contraposición de ideas opuestas</div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • "<strong>Vivo</strong> sin <strong>vivir</strong> en mí" (Santa Teresa)<br>
+                            • "Es tan corto el <strong>amor</strong> y tan largo el <strong>olvido</strong>"<br>
+                            • "Cuando quiero llorar no lloro, y a veces lloro sin querer"<br>
+                            • "<strong>Blanco</strong> y <strong>negro</strong>"
+                        </div>
+                    </div>
+                    <div class="visual-diagram">
+                        ⚡ Concepto A ⚔️ Concepto OPUESTO
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🎵 ANÁFORA</div>
+                    <div class="item-desc">Repetición de palabras al inicio de versos/frases</div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            <strong>"Temprano</strong> madrugó la madrugada,<br>
+                            <strong>temprano</strong> estás rodando por el suelo." (Miguel Hernández)
+                        </div>
+                    </div>
+                    <div class="visual-diagram">
+                        🔁 Palabra... [verso]<br>
+                        🔁 Palabra... [verso]<br>
+                        🔁 Palabra... [verso]
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🎀 EPÍTETO</div>
+                    <div class="item-desc">Adjetivo que resalta una cualidad inherente</div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • "<strong>Blanca</strong> nieve" ❄️ (la nieve siempre es blanca)<br>
+                            • "<strong>Verde</strong> hierba" 🌱<br>
+                            • "<strong>Oscura</strong> noche" 🌃<br>
+                            • "<strong>Roja</strong> sangre" 🩸
+                        </div>
+                    </div>
+                    <div class="visual-diagram">
+                        💡 Adjetivo + Sustantivo (cualidad obvia)
+                    </div>
+                </div>
+            </div>
+
+            <!-- MÉTRICA -->
+            <div class="card">
+                <h3 class="card-title">📏 Métrica - Medir Versos</h3>
+
+                <div class="item">
+                    <div class="item-title">🔗 SINALEFA</div>
+                    <div class="item-desc">Unir vocal final con vocal inicial</div>
+                    <div class="visual-diagram">
+                        "co-mo<strong>_u</strong>-na<strong>_o</strong>-la" = 5 sílabas<br>
+                        (sin sinalefa serían 7)
+                    </div>
+                    <div class="example-box">
+                        <div class="example-content">
+                            • "Mi<strong>_a</strong>-mi-go" = 3 sílabas (no 4)<br>
+                            • "tie-ne<strong>_u</strong>-na" = 3 sílabas (no 4)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🎯 LEY DEL ACENTO FINAL</div>
+                    <div class="visual-diagram">
+                        <strong style="color: #fbbf24;">AGUDA</strong> (última sílaba) ➜ +1<br>
+                        a-mor (2) ➜ 2+1 = <strong>3 sílabas métricas</strong><br><br>
+
+                        <strong style="color: #3b82f6;">LLANA</strong> (penúltima) ➜ igual<br>
+                        ca-sa (2) ➜ <strong>2 sílabas métricas</strong><br><br>
+
+                        <strong style="color: #10b981;">ESDRÚJULA</strong> (antepenúltima) ➜ -1<br>
+                        pá-ja-ro (3) ➜ 3-1 = <strong>2 sílabas métricas</strong>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">📊 TIPOS DE VERSOS</div>
+                    
+                    <div class="visual-diagram">
+                        <strong style="color: #fbbf24;">ARTE MENOR</strong> (2-8 sílabas)<br>
+                        📌 Octosílabo (8) ← Más común<br><br>
+
+                        <strong style="color: #3b82f6;">ARTE MAYOR</strong> (9+ sílabas)<br>
+                        📌 Endecasílabo (11)<br>
+                        📌 Alejandrino (14)
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🎵 RIMA</div>
+                    
+                    <div class="visual-diagram">
+                        <strong style="color: #fbbf24;">CONSONANTE</strong> (vocales + consonantes)<br>
+                        vi<strong>ento</strong> - mom<strong>ento</strong><br><br>
+
+                        <strong style="color: #3b82f6;">ASONANTE</strong> (solo vocales)<br>
+                        c<strong>a</strong>s<strong>a</strong> - <strong>a</strong>lm<strong>a</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CANTAR DE MIO CID -->
+            <div class="card" style="border: 2px solid var(--primary); box-shadow: var(--shadow-glow);">
+                <h3 class="card-title" style="font-size: 1.5rem;">⚔️ CANTAR DE MIO CID (c. 1200)</h3>
+                
+                <div class="visual-diagram" style="font-size: 1.1rem; padding: 2rem;">
+                    🏆 Único cantar de gesta castellano conservado casi completo<br>
+                    📜 3.735 versos<br>
+                    👤 Autor anónimo<br>
+                    📏 Verso irregular: 14-16 sílabas<br>
+                    🎵 Rima asonante en tiradas
+                </div>
+
+                <div class="item">
+                    <div class="item-title">📖 ESTRUCTURA - 3 CANTARES</div>
+                    
+                    <div class="example-box">
+                        <div class="example-title">1️⃣ CANTAR DEL DESTIERRO</div>
+                        <div class="example-content">
+                            🏰 Cid sale de Castilla desterrado injustamente<br>
+                            💪 Comienza sus conquistas
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <div class="example-title">2️⃣ CANTAR DE LAS BODAS</div>
+                        <div class="example-content">
+                            🏛️ Conquista Valencia<br>
+                            👑 Rey le perdona<br>
+                            💑 Hijas se casan con infantes de Carrión
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <div class="example-title">3️⃣ CANTAR DE LA AFRENTA DE CORPES</div>
+                        <div class="example-content">
+                            💔 Infantes maltratan a las hijas<br>
+                            ⚖️ Cid pide justicia<br>
+                            ⚔️ Vence en duelo<br>
+                            💍 Hijas se casan con infantes de Navarra y Aragón
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">🎯 TEMAS CENTRALES</div>
+                    
+                    <div class="visual-diagram">
+                        <strong style="color: #fbbf24; font-size: 1.2rem;">🛡️ HONOR</strong> (Eje central)<br>
+                        Pérdida → Recuperación → Aumento<br><br>
+                        
+                        ⚖️ <strong>Justicia</strong> - Rey como garante<br>
+                        🤝 <strong>Lealtad</strong> - Fiel al rey<br>
+                        📈 <strong>Ascenso social</strong> - Emparenta con reyes
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-title">👤 PERSONAJE DEL CID</div>
+                    
+                    <div class="example-box">
+                        <div class="example-content">
+                            ✅ <strong>Héroe realista</strong> (no idealizado)<br>
+                            👑 <strong>Buen vasallo</strong> (leal al rey)<br>
+                            👨‍👩‍👧‍👧 <strong>Padre y esposo ejemplar</strong><br>
+                            🧠 <strong>Estratega inteligente</strong><br>
+                            😌 <strong>Mesurado y prudente</strong><br>
+                            ✝️ <strong>Religioso</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div style="text-align: center; padding: 3rem; color: var(--text-muted);">
+            <p style="font-size: 1.1rem; margin-bottom: 1rem;">¡Éxito en tu examen! 🎓</p>
+            <p>Estudia los ejemplos visuales para memorizar mejor cada concepto 📚✨</p>
+        </div>
+    </div>
+
+    <button class="print-btn" onclick="window.print()">🖨️ Imprimir</button>
+</body>
+</html>
